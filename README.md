@@ -106,9 +106,8 @@ Success: You have been registered for CS101 - Introduction to Programming.
 Remaining seats: 2
 ```
 
-## Author Notes
+### Author
+**Mrunali Oza**
 
-This project was built as part of the CODSOFT Java Development Internship
-program to demonstrate Core Java, Object-Oriented Programming principles
-(encapsulation, constructors, classes/objects, ArrayLists, getters), and
-console-based application design.
+### Internship
+Java Development Internship - CODSOFT
